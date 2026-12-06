@@ -12,11 +12,10 @@ export const site = {
     "I'm an MSc Data Science student at the University of Surrey with an academic foundation in Artificial Intelligence and Data Science. I'm interested in turning complex data into meaningful insights and building intelligent solutions with machine learning and emerging AI technologies.",
   university: "University of Surrey",
   location: "United Kingdom",
-  availability: "Open to UK placement opportunities",
+  availability: "Open to 2027 UK placement opportunities",
 
-  // CONFIRM: this is the email from your previous CV and portfolio.
-  // Replace it here if you set up a dedicated professional address.
-  email: "tkmohith2006@gmail.com",
+  // Same address as the CV and LinkedIn.
+  email: "mohithtk73@gmail.com",
 
   github: "https://github.com/Mohith-373",
   linkedin: "https://www.linkedin.com/in/mohith-tk-5412632a2/",
@@ -35,7 +34,7 @@ export const site = {
   contactFormEndpoint: "",
 
   // Shown in the footer and the "Currently building" section. Update when you edit content.
-  lastUpdated: "October 2026",
+  lastUpdated: "December 2026",
 
   seo: {
     title: "Mohith T K | MSc Data Science | University of Surrey",

@@ -2,9 +2,9 @@
 // experience and personal interests. Edit the arrays below to update the site.
 
 export const about = [
-  "I studied Artificial Intelligence and Data Science at Rathinam College of Arts and Science in Coimbatore, where my projects included stroke-risk prediction and an encrypted vehicle black box. In 2026 I moved to the UK to begin an MSc in Data Science at the University of Surrey.",
+  "I studied Artificial Intelligence and Data Science at Rathinam College of Arts and Science in Coimbatore, where my projects included stroke-risk prediction and an encrypted vehicle black box. In 2026 I moved to the UK for an MSc in Data Science at the University of Surrey, which runs until 2028.",
   "I'm most interested in analytical problem-solving: understanding a complex dataset, finding the patterns that matter, building predictive models and checking whether the results hold up statistically. I want to apply that to real problems, especially in healthcare and safety.",
-  "Alongside my studies I build independent projects, from a market drawdown alert system to backend services, to practise the engineering side of working with data. I'm looking for a placement in data science, data analytics, machine learning or AI in the UK.",
+  "Alongside my studies I work part-time as a Warehouse Associate at Amazon in Weybridge, and I build independent projects, from a market drawdown alert system to backend services, to practise the engineering side of working with data. I'm looking for a 12-month placement in the UK from 2027, in data science, data engineering or cloud engineering.",
 ];
 
 export const researchInterests = [
@@ -44,7 +44,7 @@ export type ResearchIcon = (typeof researchInterests)[number]["icon"];
 
 export const education = [
   {
-    years: "2026 – 2027",
+    years: "2026 – 2028",
     degree: "MSc Data Science",
     institution: "University of Surrey",
     place: "Guildford, United Kingdom",
@@ -149,6 +149,12 @@ export const coursesInProgress: CourseInProgress[] = [
 ];
 
 export const experience = [
+  {
+    period: "Nov 2026 – present",
+    kind: "Part-time job",
+    title: "Amazon, Weybridge: Warehouse Associate",
+    text: "Rotate between picking, packing and stowing, using handheld scanners to process orders accurately against hourly targets, following strict health and safety procedures, and balancing shifts with full-time MSc study.",
+  },
   {
     period: "2026 – present",
     kind: "MSc coursework",

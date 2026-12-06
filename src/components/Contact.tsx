@@ -43,7 +43,7 @@ export function Contact() {
             Let&apos;s connect and build something meaningful.
           </h2>
           <p className="mx-auto mt-5 max-w-xl leading-relaxed text-muted">
-            I&apos;m looking for data science, data analytics, machine learning and AI placements in the UK. Email is the
+            I&apos;m looking for a 2027 placement in the UK in data science, data engineering or cloud engineering. Email is the
             quickest way to reach me.
           </p>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-3">

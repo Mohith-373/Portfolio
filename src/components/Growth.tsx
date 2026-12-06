@@ -100,8 +100,8 @@ export function Experience() {
   return (
     <Section
       id="experience"
-      title="Academic & independent experience"
-      lead="Coursework, academic and independent work. None of it is paid employment."
+      title="Experience"
+      lead="Part-time work alongside my MSc, plus coursework, academic and independent projects."
     >
       <ol data-reveal className="card divide-y divide-line px-5 sm:px-8">
         {experience.map((item) => (
